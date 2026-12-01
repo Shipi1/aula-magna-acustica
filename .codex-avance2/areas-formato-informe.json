@@ -1,0 +1,55 @@
+{
+  "fuente": "modelo-3d/aula-magna.obj",
+  "revision": "v2.2",
+  "areas_m2": {
+    "Piso": 1235.381682121141,
+    "Otros": 526.1437263200143,
+    "Cielo": 1318.4583097004322,
+    "Muro lateral 1": 424.12607444153804,
+    "Muro frontal": 243.96460000000002,
+    "Muro lateral 2": 424.1260779165379,
+    "Muro posterior": 190.46877671784983
+  },
+  "total_m2": 4362.669247217514,
+  "grupos": {
+    "Piso": {
+      "escenario": 210.86918585562702,
+      "butacas_platea": 430.0397725156142,
+      "butacas_alta_frontal": 132.69098833356367,
+      "butacas_alta_posterior": 100.00524435754097,
+      "pasillos_alfombra": 153.68179227300854,
+      "madera_expuesta": 208.09469878578096
+    },
+    "Otros": {
+      "frente_balcon": 99.11594602437185,
+      "embocadura": 341.11019999999996,
+      "antepecho": 60.49969352173206,
+      "pilares": 25.417886773909242
+    },
+    "Cielo": {
+      "bajo_balcon": 282.1486097004321,
+      "cielo": 341.309,
+      "cielo_1": 191.77259999999993,
+      "cielo_2": 124.81549999999999,
+      "cielo_3": 125.98200000000004,
+      "cielo_4": 125.2820999999999,
+      "cielo_5": 127.14850000000006
+    },
+    "Muro lateral 1": {
+      "muros": 307.67363296742155,
+      "laterales_altos": 116.45244147411648
+    },
+    "Muro frontal": {
+      "muros": 243.96460000000002
+    },
+    "Muro lateral 2": {
+      "muros": 304.79631251538444,
+      "laterales_altos": 119.3297654011535
+    },
+    "Muro posterior": {
+      "fondo_alto": 112.46656231999997,
+      "cortinas_fondo": 78.00221439784987
+    }
+  },
+  "puertas_ventanas": "Incluidas en envolvente equivalente, sin área independiente"
+}
